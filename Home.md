@@ -15,3 +15,11 @@ LTE GTP Simulator uses gnu-style of command line options.
 **--session-rate**:  Number of UE sessions created per second (rate period)
 
 **--rate-period**:   Default is one second. This options allows user to change the rate period
+
+**--local-ip**:      Local IP Address at which the GTP simulator will listen for GTPv2-C messages from peer entity
+
+**--remote-ip**:     Remote peer IP Address, GTP simulator sends all initiating messages to this IP address
+
+**--local-port**:    Local GTPv2-C listening port. Default value is 2123.
+
+**--remote-port**:   Remote peer UDP port number. 
