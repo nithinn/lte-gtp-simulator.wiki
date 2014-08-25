@@ -41,3 +41,6 @@ LTE GTP Simulator uses gnu-style of command line options.
 **--log-level**: Logging level for debugging purposes, default value = 1
 
 **--trace-msg**: Log the hex dump of GTPv2-C messages
+
+**-trace-msg-file**: Change the file where the hex dump of GTPv2-C messages has to be written to. By default
+the file name is gsim<pid>.log, where pid is process-id of gsim process.
