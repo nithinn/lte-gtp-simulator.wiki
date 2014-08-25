@@ -11,3 +11,7 @@ LTE GTP Simulator uses gnu-style of command line options.
 **--node**:          Type of the LTE Core network node to be simulated
 
 **--num-sessions**:  Maximum number of user (IMSI) sessions to be created
+
+**--session-rate**:  Number of UE sessions created per second (rate period)
+
+**--rate-period**:   Default is one second. This options allows user to change the rate period
