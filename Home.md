@@ -8,6 +8,8 @@ gsim [options] scenario_file.xml
 ### Command Line Options
 LTE GTP Simulator uses gnu-style of command line options.
 
+***
+
 **--node**:          Type of the LTE Core network node to be simulated
 
 **--num-sessions**:  Maximum number of user (IMSI) sessions to be created
