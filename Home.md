@@ -22,4 +22,20 @@ LTE GTP Simulator uses gnu-style of command line options.
 
 **--local-port**:    Local GTPv2-C listening port. Default value is 2123.
 
-**--remote-port**:   Remote peer UDP port number. 
+**--remote-port**:   Remote peer UDP port number
+
+**--t3-timer**: GTP retransmission timer (T3 Timer)
+
+**--n3-requests**: GTP retransmission counter, number of times a GTP message be retransmitted
+
+**--disp-timer**: Interval in seconds the session statistics display screen be refreshed
+
+**--disp-target**: Scenario statistics display to be directed to a file or screen, default value is screen
+
+**--error-file**: File name where the error logs has to be written
+
+**--log-file**: File name where the debug logs has to be written
+
+**--log-level**: Logging level for debugging purposes, default value = 1
+
+**--trace-msg**: Log the hex dump of GTPv2-C messages
