@@ -52,3 +52,5 @@ the file name is gsim<pid>.log, where pid is process-id of gsim process.
 ### Running GTP Simulator
 
 ### Xml Scenario
+* [Scenario]
+* [Messages]
