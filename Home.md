@@ -53,4 +53,4 @@ the file name is gsim<pid>.log, where pid is process-id of gsim process.
 
 ### Xml Scenario
 * [Scenario](https://github.com/nithinn/LTE-GTP-Simulator/wiki/Scenario)
-* [Messages]
+* [Messages](https://github.com/nithinn/LTE-GTP-Simulator/wiki/Messages)
