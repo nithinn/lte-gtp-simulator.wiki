@@ -46,9 +46,8 @@ LTE GTP Simulator uses gnu-style of command line options.
 the file name is gsim<pid>.log, where pid is process-id of gsim process.
 
 ### Developing LTE GTP Simulator
-[1. Compiling GTP Simulator](https://github.com/nithinn/LTE-GTP-Simulator/wiki/Developing-GTP-Simulator)
-
-[2. Coding Standards](https://github.com/nithinn/LTE-GTP-Simulator/wiki/Developing-GTP-Simulator)
+* [Compiling GTP Simulator](https://github.com/nithinn/LTE-GTP-Simulator/wiki/Developing-GTP-Simulator)
+* [Coding Standards](https://github.com/nithinn/LTE-GTP-Simulator/wiki/Developing-GTP-Simulator)
 
 ### Running GTP Simulator
 
