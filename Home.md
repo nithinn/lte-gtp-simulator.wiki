@@ -7,7 +7,7 @@ gsim [options] scenario_file.xml
 
 ### Sample Screen Shots
 **MME**
-![](https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png)
+![MME S10 Interface Simulator](https://github.com/nithinn/LTE-GTP-Simulator/blob/master/images/scr.png)
 
 **SGW**
 
