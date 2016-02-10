@@ -7,7 +7,7 @@ gsim [options] scenario_file.xml
 
 ### Sample Screen Shots
 **MME**
-![](C:\Users\nnelli\Desktop\scr.png)
+![](https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png)
 
 **SGW**
 
