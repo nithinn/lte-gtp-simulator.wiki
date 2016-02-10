@@ -6,7 +6,7 @@ The simulator is run from a command line terminal with a set of 'option' paramet
 gsim [options] scenario_file.xml
 
 ### Sample Screen Shots
-# MME
+#### MME
 ![MME S10 Interface Simulator](https://github.com/nithinn/LTE-GTP-Simulator/blob/master/images/scr.png)
 
 **SGW**
