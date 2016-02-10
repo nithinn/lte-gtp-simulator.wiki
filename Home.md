@@ -6,7 +6,11 @@ The simulator is run from a command line terminal with a set of 'option' paramet
 gsim [options] scenario_file.xml
 
 ### Sample Screen Shots
+**MME**
 ![](C:\Users\nnelli\Desktop\scr.jpg)
+
+**SGW**
+
 
 ### Command Line Options
 LTE GTP Simulator uses gnu-style of command line options.
