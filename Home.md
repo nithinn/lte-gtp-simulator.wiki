@@ -9,7 +9,7 @@ gsim [options] scenario_file.xml
 #### MME
 ![MME S10 Interface Simulator](https://github.com/nithinn/LTE-GTP-Simulator/blob/master/images/scr.png)
 
-**SGW**
+#### SGW
 
 
 ### Command Line Options
