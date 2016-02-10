@@ -3,7 +3,7 @@ LTE GTP Simulator simulates a 3gpp LTE GTPv2-C signalling interface. The idea is
 ### Using LTE GTP Simulator
 The simulator is run from a command line terminal with a set of 'option' parameters which controls the behaviour of the simulator. The last argument of command line is the xml scenario file.
 
-gsim [options] scenario_file.xml
+gsim [options] <scenario_file>
 
 ### Sample Screen Shots
 #### MME
