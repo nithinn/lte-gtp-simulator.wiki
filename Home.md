@@ -7,7 +7,7 @@ gsim [options] scenario_file.xml
 
 ### Sample Screen Shots
 #### MME
-![MME S11 Interface Simulator](https://github.com/nithinn/LTE-GTP-Simulator/blob/master/images/scr.png)
+![MME S11 Interface Simulator](https://github.com/nithinn/LTE-GTP-Simulator/blob/master/images/mme.png)
 
 #### SGW
 ![SGW S11 Interface Simulator](https://github.com/nithinn/LTE-GTP-Simulator/blob/master/images/sgw.png)
