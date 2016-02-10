@@ -10,7 +10,7 @@ gsim [options] scenario_file.xml
 ![MME S11 Interface Simulator](https://github.com/nithinn/LTE-GTP-Simulator/blob/master/images/scr.png)
 
 #### SGW
-
+![SGW S11 Interface Simulator](https://github.com/nithinn/LTE-GTP-Simulator/blob/master/images/sgw.png)
 
 ### Command Line Options
 LTE GTP Simulator uses gnu-style of command line options.
