@@ -7,7 +7,7 @@ gsim [options] scenario_file.xml
 
 ### Sample Screen Shots
 **MME**
-![](C:\Users\nnelli\Desktop\scr.jpg)
+![MME S11 Interface Simulator](C:\Users\nnelli\Desktop\scr.jpg)
 
 **SGW**
 
