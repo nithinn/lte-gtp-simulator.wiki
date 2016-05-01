@@ -1,4 +1,5 @@
-LTE GTP Simulator simulates a 3gpp LTE GTPv2-C signalling interface. The idea is to represent a signalling exchange between two LTE core network nodes as a 'scenario' in xml file. The scenario file contains messages exchanged between two LTE core network nodes. Each message and its contents are represented in xml.
+LTE GTP Simulator is a 3gpp LTE GTPv2-C signaling simulator and load generator. Any LTE GTPV2-C signaling scenario can easily be represented in XML and the simulator replays the scenario. The simulator provides command line options to control the scenario execution.
+A scenario file, written in xml is a sequence of GTPC messages that is exchanged between between two LTE core network nodes. Each message, its informational elements etc are represented in XML. The scenario is then simulated by the GTP Simulator for a single UE or for multiple UEs in the form of load generator.
 
 ### Using LTE GTP Simulator
 The simulator is run from a command line terminal with a set of 'option' parameters which controls the behaviour of the simulator. The last argument of command line is the xml scenario file.
